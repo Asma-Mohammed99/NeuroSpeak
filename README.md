@@ -1,2 +1,5 @@
-# NeuroSpeak AI 
-a Streamlit-based multi-subject EEG prediction interface. It demonstrates personalized inner-speech classification, decoding raw brain waves into four directional commands (Up, Down, Left, Right). 
+Sample data for NeuroSpeak AI
+
+This folder contains a small demonstration bundle extracted from the original recordings. It is intentionally small enough for GitHub.
+
+Place full `.fif` files in `large_data/` (local, not committed).

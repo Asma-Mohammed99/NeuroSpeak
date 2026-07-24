@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000">
+  <defs>
+    <radialGradient id="glow1" cx="20%" cy="15%" r="55%">
+      <stop offset="0" stop-color="#23d5f5" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#23d5f5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="82%" cy="35%" r="48%">
+      <stop offset="0" stop-color="#7c6cff" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54e6ff" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#54e6ff" stop-opacity=".7"/>
+      <stop offset=".7" stop-color="#8a7dff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#8a7dff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1800" height="1000" fill="#050b18"/>
+  <rect width="1800" height="1000" fill="url(#glow1)"/>
+  <rect width="1800" height="1000" fill="url(#glow2)"/>
+  <g opacity=".16" stroke="#68dff7" fill="none">
+    <path d="M-30 250 C120 250 120 180 250 180 S390 330 510 330 650 140 790 140 920 310 1050 310 1200 190 1330 190 1480 290 1830 250"/>
+    <path d="M-30 440 C100 440 120 420 240 420 L315 420 335 360 365 510 395 310 425 470 450 420 650 420 C810 420 850 380 1010 380 L1110 380 1130 330 1160 500 1190 300 1225 445 1260 380 1830 380"/>
+    <path d="M-30 720 C180 720 260 650 450 650 S730 790 930 790 1190 610 1410 610 1600 710 1830 710"/>
+  </g>
+  <g opacity=".33" filter="url(#blur)" stroke="url(#wave)" stroke-width="8" fill="none">
+    <path d="M40 545 C160 545 220 535 300 535 L380 535 410 475 445 650 480 390 515 605 550 535 680 535 C820 535 870 500 980 500 L1060 500 1090 440 1125 625 1160 405 1198 575 1230 500 1430 500 C1560 500 1620 530 1760 530"/>
+  </g>
+  <g transform="translate(1370 95)" opacity=".12" stroke="#b8f5ff" fill="none" stroke-width="3">
+    <path d="M145 15c-70 0-127 55-127 123 0 40 20 76 51 98v50c0 20 16 36 36 36h82c20 0 36-16 36-36v-50c31-22 50-58 50-98C273 70 216 15 145 15z"/>
+    <path d="M145 32v262M80 65c38 17 52 45 65 77M211 65c-38 17-52 45-66 77M62 131c45 0 66 17 83 43M228 131c-45 0-66 17-83 43M82 218c25-17 43-21 63-21M208 218c-25-17-43-21-63-21"/>
+  </g>
+</svg>
